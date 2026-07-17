@@ -9,6 +9,7 @@ import registerAdminRoutes from "./src/routes/registerAdmin.js"
 import loginAdminRoutes from "./src/routes/loginAdmin.js"
 import registerClientRoutes from "./src/routes/registerClient.js"
 import loginClientRoutes from "./src/routes/loginClient.js"
+import recoverClientPasswordRoutes from "./src/routes/recoverClientPassword.js"
 import registerEmployeeRoutes from "./src/routes/registerEmployee.js"
 import loginEmployeeRoutes from "./src/routes/loginEmployee.js"
 import productRoutes from "./src/routes/product.js"
@@ -41,6 +42,7 @@ app.use("/api/loginAdmin", loginAdminRoutes);
 //client
 app.use("/api/registerClient", registerClientRoutes)
 app.use("/api/loginClient", loginClientRoutes)
+app.use("/api/recoverClientPassword", recoverClientPasswordRoutes)
 //employee
 app.use("/api/registerEmployee", registerEmployeeRoutes)
 app.use("/api/loginEmployee", loginEmployeeRoutes)
